@@ -1,5 +1,10 @@
-﻿# Rust build artifacts
+# Rust build artifacts
 /target/
+
+# Packaged releases and local verification captures
+/release/
+/verification/
+/repair-git.ps1
 
 # Debug symbols and generated files
 *.pdb
