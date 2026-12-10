@@ -1,11 +1,29 @@
+﻿# Rust build artifacts
 /target/
+
+# Debug symbols and generated files
 *.pdb
 *.ilk
 *.obj
 *.lib
-*.exe
-*.dll
-.vscode/
-.idea/
-.DS_Store
+*.exp
+
+# Windows temporary files
 Thumbs.db
+Desktop.ini
+*.lnk
+*.tmp
+
+# Logs and local runtime data
+*.log
+/state.json
+/config.json
+
+# IDE files
+.idea/
+.vs/
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
